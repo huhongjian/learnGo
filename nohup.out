@@ -1113,3 +1113,9 @@ java.lang.Throwable: Control-flow exceptions (e.g. this class kotlinx.coroutines
 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
 	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
 Caused by: kotlinx.coroutines.JobCancellationException: LazyStandaloneCoroutine was cancelled; job=LazyStandaloneCoroutine{Cancelling}@3bb9e8ba
+2026-11-28 12:55:12,055 [136022580]   WARN - #org.intellij.plugins.markdown.ui.preview.jcef.impl.JcefBrowserPipeImpl - No subscribers for documentReady!
+Attached data: 
+2026-11-29 14:35:18,134 [228428659]   WARN - #c.i.i.IdeEventQueue - System clock's jumped back by ~1 sec
+2026-11-29 15:59:50.706 goland[4706:231031] LWCToolkit_doAWTRunLoopImpl: invalid state: blockingMainThread = YES !
+2026-11-29 15:59:50.709 goland[4706:231031] LWCToolkit_doAWTRunLoopImpl: invalid state: blockingMainThread = YES !
+2026-11-29 15:59:52.085 goland[4706:231031] LWCToolkit_doAWTRunLoopImpl: invalid state: blockingMainThread = YES !
