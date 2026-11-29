@@ -5,7 +5,6 @@ import "fmt"
 // AcWing789
 // 789. 数的范围
 // 这个题目比较特殊的是，会同时用到两个二分查找的模板
-
 func AcWing789() {
 	var n, m int
 	fmt.Scanf("%d%d", &n, &m)
