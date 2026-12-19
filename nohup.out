@@ -1897,3 +1897,5 @@ WARNING: Restricted methods will be blocked in a future release unless native ac
 2026-12-19 10:54:00,208 [745369894]   WARN - #org.intellij.plugins.markdown.ui.preview.jcef.impl.JcefBrowserPipeImpl - No subscribers for documentReady!
 Attached data: 
 2026-12-19 13:57:04.331 goland[17866:713918] IMKClient Stall detected, *please Report* your user scenario attaching a spindump (or sysdiagnose) that captures the problem - (imkxpc_selectedRangeWithReply:) block performed very slowly (1.28 secs).
+2026-12-19 14:56:16,189 [759905875]   WARN - org.apache.velocity.deprecation - configuration key 'resource.loader' has been deprecated in favor of 'resource.loaders'
+2026-12-19 14:56:16,191 [759905877]   WARN - org.apache.velocity.deprecation - configuration key 'includes.resource.loader.instance' has been deprecated in favor of 'resource.loader.includes.instance'
